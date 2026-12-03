@@ -44,10 +44,10 @@ package.json                  # skrip dev (`build:css`, `dev:css`, `assets`, `se
 - [x] 16. Verifikasi ulang di browser Headless Edge (desktop `1440×900` & mobile `375×812`) serta inspeksi visual *screenshot*
 
 ## Checklist Pembaruan v1.2 (Bingkai Foto Resmi / Twibbon pada Bagan Struktur Organisasi)
-- [x] 17. Tambahkan bingkai foto resmi (*twibbon* navy + garis tepi emas, emblem `logo-emblem.png` di kanan atas, dan pita label `BPKD-WIL 1` di bawah) pada seluruh 15 kartu personel di `tools/generate-assets.mjs`
+- [x] 17. Tambahkan bingkai foto resmi (*twibbon* navy + garis tepi emas) dengan pita bawah terpadu `(Logo) BPKD-WIL 1` (emblem `logo-emblem.png` berdampingan dengan teks `BPKD-WIL 1`, tanpa logo menimpa foto) pada seluruh 15 kartu personel di `tools/generate-assets.mjs`
 - [x] 18. Perkuat penulisan hasil *screenshot* via berkas sementara `.tmp/bagan.png` serta pembersihan `.tmp` dengan retry di `tools/generate-assets.mjs`
-- [x] 19. Generate ulang `assets/img/struktur-organisasi.png` (`386 KB`, `2400×1650`) menggunakan `npm run assets`
-- [x] 20. Inspeksi visual `assets/img/struktur-organisasi.png` untuk memastikan 15 bingkai tampil seragam tanpa terpotong atau menutupi wajah
+- [x] 19. Generate ulang `assets/img/struktur-organisasi.png` (`375 KB`, `2400×1650`) menggunakan `npm run assets`
+- [x] 20. Inspeksi visual `assets/img/struktur-organisasi.png` untuk memastikan 15 bingkai tampil seragam, logo & teks berada dalam satu pita bawah bingkai, tanpa terpotong atau menutupi foto
 
 ## Catatan Data
 - Induk: Disnakertrans Provinsi Kalimantan Selatan (UPTD Balai Pengawasan Ketenagakerjaan Daerah Wilayah I, berkedudukan di Banjarmasin).
@@ -64,4 +64,4 @@ package.json                  # skrip dev (`build:css`, `dev:css`, `assets`, `se
   - **CSS & Aset**: `npm run build:css` berhasil (`Done in 303ms`); `npm run assets` merender `assets/img/struktur-organisasi.png` (`362 KB`, `2400×1650`) bebas watermark dummy dengan logo resmi dan seluruh 15 personel tahun 2026.
   - **Modul SOP Nonaktif Sementara**: Dengan `fitur.tampilkanSop = false`, `#sop` dan modal PDF tidak dirender di DOM (`sopSectionExists: false`, `pdfModalExists: false`), tautan nav menjadi 3 item (`Beranda & Profil`, `Struktur Organisasi`, `Kontak & Wilayah`), statistik hero menampilkan `15 Personel`, dan tombol aksi cepat layanan mengarah ke `#tupoksi` / `#kontak`. Untuk mengaktifkan kembali cukup ubah `fitur.tampilkanSop: true` di `assets/js/data.js`.
   - **Browser Check (`1440×900` & `375×812`)**: Seluruh 15 asersi lolos (`consoleErrors: []`, `pageErrors: []`, `failedNetworkCount: 0`, `non200Requests: []`, `horizontalOverflow: false` desktop & mobile), logo header & footer terpasang bersih, latar `#kontak` bergantian mulus menjadi `bg-slate-50` dengan kartu `bg-white`, dan lightbox zoom (`100%` → `156%`) + `Escape` berjalan normal.
-- **Pembaruan v1.2 (Bingkai Foto Resmi pada Bagan Struktur)**: `npm run assets` menghasilkan `assets/img/struktur-organisasi.png` (`386 KB`, `394802` byte) dengan bingkai resmi `BPKD-WIL 1` dan emblem `BINWASNAKER` pada seluruh 15 kartu personel (7 foto + 8 *placeholder*); inspeksi visual memastikan wajah tetap terlihat jelas dan tata letak bagan rapi tanpa *overflow*.
+- **Pembaruan v1.2 (Bingkai Foto Resmi pada Bagan Struktur)**: `npm run assets` menghasilkan `assets/img/struktur-organisasi.png` (`375 KB`, `384000` byte) dengan bingkai terpadu yang menempatkan emblem `BINWASNAKER` dan label `BPKD-WIL 1` berdampingan pada pita emas di bagian bawah bingkai (terpisah dari foto) untuk seluruh 15 kartu personel (7 foto + 8 *placeholder*); inspeksi visual memastikan wajah, logo, teks, dan tata letak bagan rapi tanpa *overflow*.

@@ -91,8 +91,10 @@ function buildBagan() {
       <div class="card ${variant}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">
         <div class="avatar">
           <div class="photo">${avatar}</div>
-          <img class="frame-logo" src="${emblemDataUri}" alt="" />
-          <div class="frame-tag">${esc(instansi.singkatan)}</div>
+          <div class="frame-bar">
+            <img class="frame-logo" src="${emblemDataUri}" alt="" />
+            <span class="frame-text">${esc(instansi.singkatan)}</span>
+          </div>
         </div>
         <div class="meta">
           <div class="role">${esc(person.jabatan)}</div>
@@ -159,16 +161,14 @@ function buildBagan() {
 
     .card { position:absolute; display:flex; align-items:center; gap:18px; background:#fff; border:2.5px solid #1b3c70;
       border-radius:18px; padding:10px 20px; box-shadow:0 7px 0 #d6e3f4; }
-    .card .avatar { position:relative; width:102px; height:124px; flex:none; border-radius:12px; overflow:hidden;
-      padding:5px 5px 23px; background:linear-gradient(160deg,#1b3c70 0%,#0f2444 100%); border:2px solid #fbbf24;
-      box-shadow:0 3px 8px rgba(15,36,68,.25); }
-    .card .avatar .photo { width:100%; height:100%; border-radius:7px; overflow:hidden; background:#e2ebf7; }
+    .card .avatar { display:flex; flex-direction:column; width:108px; height:124px; flex:none; border-radius:11px; overflow:hidden;
+      background:#0f2444; border:2px solid #fbbf24; box-shadow:0 0 0 1.5px #1b3c70, 0 3px 8px rgba(15,36,68,.22); }
+    .card .avatar .photo { flex:1; min-height:0; width:100%; overflow:hidden; background:#e2ebf7; }
     .card .avatar .photo img, .card .avatar .photo svg { width:100%; height:100%; object-fit:cover; object-position:top center; display:block; }
-    .card .avatar .frame-logo { position:absolute; top:3px; right:3px; width:26px; height:30px; object-fit:contain;
-      filter:drop-shadow(0 1px 2px rgba(0,0,0,.45)); }
-    .card .avatar .frame-tag { position:absolute; left:0; right:0; bottom:0; height:21px; display:flex; align-items:center;
-      justify-content:center; background:#fbbf24; color:#09162b; font-size:11.5px; font-weight:800; letter-spacing:.6px;
-      white-space:nowrap; }
+    .card .avatar .frame-bar { flex:none; height:24px; padding:0 5px; display:flex; align-items:center; justify-content:center; gap:4px;
+      background:#fbbf24; border-top:1.5px solid #0f2444; }
+    .card .avatar .frame-logo { width:16px; height:18px; object-fit:contain; flex:none; display:block; }
+    .card .avatar .frame-text { font-size:10.5px; font-weight:800; letter-spacing:.35px; color:#09162b; line-height:1; white-space:nowrap; }
     .card .meta { min-width:0; flex:1; }
     .card .role { display:inline-block; font-size:15.5px; font-weight:800; text-transform:uppercase; letter-spacing:.45px;
       color:#1b3c70; background:#eef4fb; padding:4px 11px; border-radius:8px; margin-bottom:7px; }
@@ -176,12 +176,13 @@ function buildBagan() {
     .card .nip { font-size:17px; font-weight:600; color:#475569; margin-top:5px; letter-spacing:.2px; }
 
     .card.kepala { background:#0f2444; border-color:#0f2444; box-shadow:0 9px 0 #fbbf24; padding:10px 24px; }
-    .card.kepala .avatar { width:104px; height:126px; }
+    .card.kepala .avatar { width:110px; height:126px; box-shadow:0 3px 10px rgba(0,0,0,.3); }
     .card.kepala .role { background:#fbbf24; color:#09162b; font-size:16px; }
     .card.kepala .nama { color:#ffffff; font-size:24px; }
     .card.kepala .nip { color:#adc6e8; font-size:18px; }
 
     .card.unit { background:#1b3c70; border-color:#15305a; box-shadow:0 8px 0 #9bb8e2; }
+    .card.unit .avatar { box-shadow:0 3px 8px rgba(9,22,43,.28); }
     .card.unit .role { background:rgba(251,191,36,.18); color:#fde68a; font-size:15px; }
     .card.unit .nama { color:#ffffff; font-size:21.5px; }
     .card.unit .nip { color:#c9daf0; }
