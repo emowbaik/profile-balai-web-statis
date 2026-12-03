@@ -79,5 +79,5 @@ Edit teks langsung pada objek `instansi` (nama, logo, tagline, tentang, visi, mi
 - **Sumber data:**
   - Logo resmi `WASNAKER I BANJARMASIN` dan data **Struktur Organisasi Tahun 2026** (jabatan, nama pejabat/pegawai, NIP, serta foto yang tersedia) bersumber dari dokumen internal balai (`Struktur Organisasi BALAI I 2026.docx`).
   - Nama induk instansi, kedudukan (Banjarmasin), wilayah kerja (Kota Banjarmasin & Kab. Barito Kuala), dan tupoksi disusun dari informasi publik Disnakertrans Provinsi Kalimantan Selatan.
-  - Alamat rinci kantor, nomor telepon, email, jam layanan spesifik, serta contoh dokumen SOP di `berkas-sop/` masih berupa data awal (*placeholder*) yang perlu dilengkapi oleh instansi.
+  - Jam layanan spesifik serta contoh dokumen SOP di `berkas-sop/` masih berupa data awal (*placeholder*) yang perlu dilengkapi oleh instansi.
 - `npm run assets` membuat ulang `assets/img/struktur-organisasi.png` dari data di `data.js` (butuh Edge/Chrome). Tambahkan `--with-sop` (`node tools/generate-assets.mjs --with-sop`) jika ingin sekaligus membuat ulang PDF contoh di `berkas-sop/`. Jangan jalankan perintah ini apabila Anda sudah mengganti `struktur-organisasi.png` secara manual.

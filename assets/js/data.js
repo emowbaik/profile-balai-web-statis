@@ -14,7 +14,7 @@
  *      publik Disnakertrans Provinsi Kalimantan Selatan (perlu verifikasi ulang
  *      oleh instansi sebelum dipublikasikan).
  *    - Struktur organisasi & data pejabat bersumber dari dokumen resmi Tahun 2026.
- *    - Nomor rumah alamat, telepon, email, serta draf daftar SOP masih bersifat contoh (dummy).
+ *    - Draf daftar SOP masih bersifat contoh (dummy).
  * ============================================================================
  */
 window.SITE_DATA = {
@@ -99,18 +99,18 @@ window.SITE_DATA = {
       },
     ],
     kontak: {
-      // Alamat & koordinat merujuk kawasan kantor Disnakertrans Kalsel (Jl. A. Yani Km. 6).
-      // Nomor rumah, telepon, dan email masih menggunakan contoh (dummy).
-      alamat:
-        "Jl. Jenderal A. Yani Km. 6 No. 99 (Alamat Dummy), Pemurus Luar, Banjarmasin Timur, Kota Banjarmasin, Kalimantan Selatan 70249",
-      telepon: "(0511) 3200-999",
-      email: "bpkd.wilayah1@dummy-instansi.go.id",
+      // Data kontak resmi BPKD Wilayah 1 (alamat, telepon, email, dan lokasi peta).
+      alamat: "Jl. Jend. A. Yani Km. 1.5 No. 01 Banjarmasin",
+      telepon: "+62 851-5120-7306",
+      email: "bpkdwilayah1@gmail.com",
       jamLayanan: [
-        { hari: "Senin – Kamis", jam: "08.00 – 16.00 WITA" },
-        { hari: "Jumat", jam: "08.00 – 11.30 WITA" },
+        { hari: "Senin – Jumat", jam: "08.00 – 16.00 WITA" },
         { hari: "Sabtu, Minggu & Libur Nasional", jam: "Tutup" },
       ],
-      urlPeta: "https://www.google.com/maps/search/?api=1&query=Disnakertrans+Provinsi+Kalimantan+Selatan+Banjarmasin",
+      urlPeta: "https://maps.app.goo.gl/yeJYQQ9hkBFSsYwEA",
+      // URL "Sematkan peta" dari Google Maps (atribut src iframe).
+      urlEmbedPeta:
+        "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d761.9353334742565!2d114.59794087067391!3d-3.32249776088557!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2de423b6feec1f57%3A0x5aed2f8b9efe7c13!2sBalai%20Pengawasan%20Ketenagakerjaan%20Daerah%20Wilayah%20I%20Prov%20Kalsel!5e0!3m2!1sid!2sid!4v1796267102893!5m2!1sid!2sid",
     },
   },
 
