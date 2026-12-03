@@ -15,7 +15,7 @@ assets/fonts/*.woff2          # Font Plus Jakarta Sans lokal
 assets/img/logo.png                   # logo resmi BINWASNAKER / WASNAKER I BANJARMASIN
 assets/img/logo-emblem.png            # varian lambang perisai tanpa teks
 assets/img/favicon.png                # ikon peramban (128x128)
-assets/img/pegawai/*.jpg              # 8 foto pejabat/pegawai (7 dari dokumen struktur 2026 + foto Arie Setiawan, S.Kom)
+assets/img/pegawai/*.jpg              # 9 foto pejabat/pegawai (7 dari dokumen struktur 2026 + Arie Setiawan, S.Kom + Rahma Dewi, S.ST., M.Kes)
 assets/img/struktur-organisasi.png    # bagan struktur organisasi 2026 resolusi tinggi (2400x1650)
 berkas-sop/*.pdf                      # 5 PDF SOP contoh lokal (aktif saat fitur.tampilkanSop = true)
 tools/generate-assets.mjs             # generator bagan struktur dari data.js (+ --with-sop untuk PDF contoh)
@@ -54,6 +54,11 @@ package.json                  # skrip dev (`build:css`, `dev:css`, `assets`, `se
 - [x] 22. Tautkan `assets/img/pegawai/arie-setiawan.jpg` pada entri `ARIE SETIAWAN, S.Kom` di `assets/js/data.js` (kini 8 foto pegawai terpasang)
 - [x] 23. Generate ulang `assets/img/struktur-organisasi.png` (`391 KB`, `2400×1650`) dan verifikasi visual tampilan foto di bingkai bagan
 
+## Checklist Pembaruan v1.4 (Penambahan Foto Rahma Dewi, S.ST., M.Kes)
+- [x] 24. Proses foto unggahan `RAHMA DEWI, S.ST., M.Kes` dengan segmentasi model dinding polinomial + Lab/GrabCut (menjaga jilbab krem utuh, menghapus bayangan dinding & watermark bawah), latar belakang biru pas foto ASN, dan simpan ke `assets/img/pegawai/rahma-dewi.jpg` (`340×375`)
+- [x] 25. Tautkan `assets/img/pegawai/rahma-dewi.jpg` pada entri `RAHMA DEWI, S.ST., M.Kes` di `assets/js/data.js` (kini 9 foto pegawai terpasang)
+- [x] 26. Generate ulang `assets/img/struktur-organisasi.png` (`404 KB`, `2400×1650`) dan verifikasi visual tampilan foto di bingkai bagan
+
 ## Catatan Data
 - Induk: Disnakertrans Provinsi Kalimantan Selatan (UPTD Balai Pengawasan Ketenagakerjaan Daerah Wilayah I, berkedudukan di Banjarmasin).
 - Wilayah kerja: **Kota Banjarmasin** dan **Kabupaten Barito Kuala**.
@@ -71,3 +76,4 @@ package.json                  # skrip dev (`build:css`, `dev:css`, `assets`, `se
   - **Browser Check (`1440×900` & `375×812`)**: Seluruh 15 asersi lolos (`consoleErrors: []`, `pageErrors: []`, `failedNetworkCount: 0`, `non200Requests: []`, `horizontalOverflow: false` desktop & mobile), logo header & footer terpasang bersih, latar `#kontak` bergantian mulus menjadi `bg-slate-50` dengan kartu `bg-white`, dan lightbox zoom (`100%` → `156%`) + `Escape` berjalan normal.
 - **Pembaruan v1.2 (Bingkai Foto Resmi pada Bagan Struktur)**: `npm run assets` menghasilkan `assets/img/struktur-organisasi.png` (`375 KB`, `384000` byte) dengan bingkai terpadu yang menempatkan emblem `BINWASNAKER` dan label `BPKD-WIL 1` berdampingan pada pita emas di bagian bawah bingkai (terpisah dari foto) untuk seluruh 15 kartu personel (7 foto + 8 *placeholder*); inspeksi visual memastikan wajah, logo, teks, dan tata letak bagan rapi tanpa *overflow*.
 - **Pembaruan v1.3 (Foto Arie Setiawan, S.Kom)**: Foto `assets/img/pegawai/arie-setiawan.jpg` (`340×375`) diproses dengan latar biru studio tanpa *halo* putih, ditautkan di `assets/js/data.js`, dan dirender ulang ke `assets/img/struktur-organisasi.png` (`391 KB`, `399911` byte) — total 8 foto pegawai dan 7 *placeholder* terverifikasi secara visual.
+- **Pembaruan v1.4 (Foto Rahma Dewi, S.ST., M.Kes)**: Foto `assets/img/pegawai/rahma-dewi.jpg` (`340×375`) diproses menggunakan model dinding 2D + `Lab` + `GrabCut` sehingga jilbab krem utuh tanpa bayangan dinding/watermark dan menyatu dengan latar biru studio ASN, ditautkan di `assets/js/data.js`, dan dirender ulang ke `assets/img/struktur-organisasi.png` (`404 KB`, `413815` byte) — total 9 foto pegawai dan 6 *placeholder* terverifikasi secara visual.

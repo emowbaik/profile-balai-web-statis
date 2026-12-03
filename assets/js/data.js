@@ -194,7 +194,7 @@ window.SITE_DATA = {
             nama: "RAHMA DEWI, S.ST., M.Kes",
             nip: "19791105 200312 2 008",
             jabatan: "Kepala Seksi Pengawas Norma K3",
-            foto: null,
+            foto: "assets/img/pegawai/rahma-dewi.jpg",
           },
           anggota: [
             {
