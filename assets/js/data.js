@@ -184,7 +184,7 @@ window.SITE_DATA = {
               nama: "ARIE SETIAWAN, S.Kom",
               nip: "19871122 201001 1 004",
               jabatan: "Jabatan Fungsional",
-              foto: null,
+              foto: "assets/img/pegawai/arie-setiawan.jpg",
             },
           ],
         },

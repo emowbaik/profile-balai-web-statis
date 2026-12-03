@@ -15,7 +15,7 @@ assets/fonts/*.woff2          # Font Plus Jakarta Sans lokal
 assets/img/logo.png                   # logo resmi BINWASNAKER / WASNAKER I BANJARMASIN
 assets/img/logo-emblem.png            # varian lambang perisai tanpa teks
 assets/img/favicon.png                # ikon peramban (128x128)
-assets/img/pegawai/*.jpg              # 7 foto pejabat/pegawai dari dokumen struktur 2026
+assets/img/pegawai/*.jpg              # 8 foto pejabat/pegawai (7 dari dokumen struktur 2026 + foto Arie Setiawan, S.Kom)
 assets/img/struktur-organisasi.png    # bagan struktur organisasi 2026 resolusi tinggi (2400x1650)
 berkas-sop/*.pdf                      # 5 PDF SOP contoh lokal (aktif saat fitur.tampilkanSop = true)
 tools/generate-assets.mjs             # generator bagan struktur dari data.js (+ --with-sop untuk PDF contoh)
@@ -49,6 +49,11 @@ package.json                  # skrip dev (`build:css`, `dev:css`, `assets`, `se
 - [x] 19. Generate ulang `assets/img/struktur-organisasi.png` (`375 KB`, `2400×1650`) menggunakan `npm run assets`
 - [x] 20. Inspeksi visual `assets/img/struktur-organisasi.png` untuk memastikan 15 bingkai tampil seragam, logo & teks berada dalam satu pita bawah bingkai, tanpa terpotong atau menutupi foto
 
+## Checklist Pembaruan v1.3 (Penambahan Foto Arie Setiawan, S.Kom)
+- [x] 21. Proses foto unggahan `ARIE SETIAWAN, S.Kom` dengan latar belakang biru pas foto seragam ASN dan simpan ke `assets/img/pegawai/arie-setiawan.jpg` (`340×375`)
+- [x] 22. Tautkan `assets/img/pegawai/arie-setiawan.jpg` pada entri `ARIE SETIAWAN, S.Kom` di `assets/js/data.js` (kini 8 foto pegawai terpasang)
+- [x] 23. Generate ulang `assets/img/struktur-organisasi.png` (`391 KB`, `2400×1650`) dan verifikasi visual tampilan foto di bingkai bagan
+
 ## Catatan Data
 - Induk: Disnakertrans Provinsi Kalimantan Selatan (UPTD Balai Pengawasan Ketenagakerjaan Daerah Wilayah I, berkedudukan di Banjarmasin).
 - Wilayah kerja: **Kota Banjarmasin** dan **Kabupaten Barito Kuala**.
@@ -65,3 +70,4 @@ package.json                  # skrip dev (`build:css`, `dev:css`, `assets`, `se
   - **Modul SOP Nonaktif Sementara**: Dengan `fitur.tampilkanSop = false`, `#sop` dan modal PDF tidak dirender di DOM (`sopSectionExists: false`, `pdfModalExists: false`), tautan nav menjadi 3 item (`Beranda & Profil`, `Struktur Organisasi`, `Kontak & Wilayah`), statistik hero menampilkan `15 Personel`, dan tombol aksi cepat layanan mengarah ke `#tupoksi` / `#kontak`. Untuk mengaktifkan kembali cukup ubah `fitur.tampilkanSop: true` di `assets/js/data.js`.
   - **Browser Check (`1440×900` & `375×812`)**: Seluruh 15 asersi lolos (`consoleErrors: []`, `pageErrors: []`, `failedNetworkCount: 0`, `non200Requests: []`, `horizontalOverflow: false` desktop & mobile), logo header & footer terpasang bersih, latar `#kontak` bergantian mulus menjadi `bg-slate-50` dengan kartu `bg-white`, dan lightbox zoom (`100%` → `156%`) + `Escape` berjalan normal.
 - **Pembaruan v1.2 (Bingkai Foto Resmi pada Bagan Struktur)**: `npm run assets` menghasilkan `assets/img/struktur-organisasi.png` (`375 KB`, `384000` byte) dengan bingkai terpadu yang menempatkan emblem `BINWASNAKER` dan label `BPKD-WIL 1` berdampingan pada pita emas di bagian bawah bingkai (terpisah dari foto) untuk seluruh 15 kartu personel (7 foto + 8 *placeholder*); inspeksi visual memastikan wajah, logo, teks, dan tata letak bagan rapi tanpa *overflow*.
+- **Pembaruan v1.3 (Foto Arie Setiawan, S.Kom)**: Foto `assets/img/pegawai/arie-setiawan.jpg` (`340×375`) diproses dengan latar biru studio tanpa *halo* putih, ditautkan di `assets/js/data.js`, dan dirender ulang ke `assets/img/struktur-organisasi.png` (`391 KB`, `399911` byte) — total 8 foto pegawai dan 7 *placeholder* terverifikasi secara visual.
